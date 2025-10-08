@@ -1,4 +1,4 @@
-# YouTube Video Analyzer - AI-Powered Study Assistant
+# Verce.ai- AI-Powered Study Assistant
 
 A modern Chrome extension that transforms YouTube into an intelligent learning platform with AI-powered video analysis, interactive chat, and music player-style controls.
 
