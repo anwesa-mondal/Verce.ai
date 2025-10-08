@@ -1,0 +1,675 @@
+/* YouTube Video Analyzer Styles */
+
+/* Floating Icon Styles */
+#yt-analyzer-icon {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1), 0 4px 16px rgba(79, 70, 229, 0.2) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+#yt-analyzer-icon:hover {
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15), 0 6px 20px rgba(79, 70, 229, 0.3) !important;
+}
+
+#yt-analyzer-icon .pulse-ring {
+  position: absolute !important;
+  top: -3px !important;
+  left: -3px !important;
+  right: -3px !important;
+  bottom: -3px !important;
+  border: 2px solid rgba(79, 70, 229, 0.4) !important;
+  border-radius: 50% !important;
+  animation: pulse 3s ease-in-out infinite !important;
+}
+
+@keyframes pulse {
+  0% { 
+    transform: scale(1); 
+    opacity: 0.8; 
+  }
+  50% { 
+    transform: scale(1.15); 
+    opacity: 0.4; 
+  }
+  100% { 
+    transform: scale(1.3); 
+    opacity: 0; 
+  }
+}
+
+/* Transparent Chat Panel Dark Theme with Strong Override Protection */
+#yt-analyzer-panel {
+  background: rgba(17, 24, 39, 0.1) !important;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2), 0 8px 32px rgba(79, 70, 229, 0.1) !important;
+  border-left: 1px solid rgba(55, 65, 81, 0.3) !important;
+  z-index: 2147483647 !important;
+  position: fixed !important;
+  isolation: isolate !important;
+  pointer-events: auto !important;
+  backdrop-filter: blur(20px) saturate(1.8) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(1.8) !important;
+}
+
+#yt-analyzer-panel * {
+  box-sizing: border-box !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+}
+
+#yt-analyzer-panel .panel-header {
+  background: linear-gradient(135deg, rgba(30, 27, 75, 0.6), rgba(49, 46, 129, 0.6)) !important;
+  border-bottom: 1px solid rgba(55, 65, 81, 0.3) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* Override Protection for Chat Messages */
+#yt-analyzer-panel #chat-messages {
+  background: transparent !important;
+  color: inherit !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  position: relative !important;
+  z-index: 1 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+#yt-analyzer-panel #chat-messages * {
+  pointer-events: auto !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+}
+
+/* Ensure all child elements respect boundaries */
+#yt-analyzer-panel input,
+#yt-analyzer-panel textarea,
+#yt-analyzer-panel button {
+  pointer-events: auto !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* Transparent Glass Morphism Effects */
+#yt-analyzer-panel .video-info {
+  background: linear-gradient(135deg, rgba(30, 27, 75, 0.4), rgba(55, 48, 163, 0.4)) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  border-bottom: 1px solid rgba(55, 65, 81, 0.3) !important;
+  /* Reduced height: smaller padding and an enforced max-height to keep the section compact */
+  padding: 8px !important;
+  max-height: 120px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+#yt-analyzer-panel .input-container {
+  background: rgba(31, 41, 55, 0.6) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-top: 1px solid rgba(55, 65, 81, 0.3) !important;
+}
+
+#yt-analyzer-panel #chat-input {
+  background: rgba(55, 65, 81, 0.7) !important;
+  border: 1px solid rgba(75, 85, 99, 0.5) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+}
+
+#yt-analyzer-panel #chat-input:focus {
+  border-color: rgba(79, 70, 229, 0.6) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2) !important;
+}
+
+/* Message styling for glass effect */
+#yt-analyzer-panel .message {
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+#yt-analyzer-panel .message.user {
+  background: rgba(79, 70, 229, 0.7) !important;
+  border: 1px solid rgba(79, 70, 229, 0.3) !important;
+}
+
+#yt-analyzer-panel .message.assistant {
+  background: rgba(249, 250, 251, 0.15) !important;
+  border: 1px solid rgba(209, 213, 219, 0.2) !important;
+}
+
+#yt-analyzer-panel * {
+  color: inherit !important;
+}
+
+#yt-analyzer-panel h3 {
+  color: #ffffff !important;
+}
+
+#yt-analyzer-panel p {
+  color: #a5b4fc !important;
+}
+
+/* Chat messages styling */
+#yt-analyzer-panel .user-message {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
+  color: #ffffff !important;
+}
+
+#yt-analyzer-panel .assistant-message {
+  background: #374151 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Force chat messages container to be transparent */
+#yt-analyzer-panel #chat-messages {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Chat Panel Animations */
+@keyframes fadeInUp {
+  from { 
+    transform: translateY(20px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes slideInRight {
+  from { 
+    transform: translateX(100%); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes slideInPanel {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Typing Indicator */
+.typing-dots {
+  display: flex !important;
+  gap: 4px !important;
+}
+
+.typing-dots span {
+  width: 4px !important;
+  height: 4px !important;
+  background: currentColor !important;
+  border-radius: 50% !important;
+  animation: typing 1.4s infinite ease-in-out !important;
+}
+
+.typing-dots span:nth-child(2) {
+  animation-delay: 0.16s !important;
+}
+
+.typing-dots span:nth-child(3) {
+  animation-delay: 0.32s !important;
+}
+
+@keyframes typing {
+  0%, 60%, 100% { 
+    transform: initial; 
+  }
+  30% { 
+    transform: translateY(-8px); 
+  }
+}
+
+/* Message Animations */
+.message {
+  animation: fadeInUp 0.4s ease !important;
+}
+
+/* Hover Effects */
+#yt-analyzer-panel button:hover {
+  background: rgba(0, 0, 0, 0.1) !important;
+  transform: scale(1.05) !important;
+  transition: all 0.2s ease !important;
+}
+
+#send-btn:hover {
+  background: linear-gradient(135deg, #3730A3, #0891B2) !important;
+  transform: scale(1.05) !important;
+}
+
+#chat-input:focus {
+  border-color: #4F46E5 !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1) !important;
+}
+
+/* Chapter Item Hover Effects */
+.chapter-item:hover {
+  transform: translateX(4px) !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Scrollbar Styling */
+#chat-messages::-webkit-scrollbar,
+#chapters-section::-webkit-scrollbar {
+  width: 6px !important;
+}
+
+#chat-messages::-webkit-scrollbar-track,
+#chapters-section::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05) !important;
+  border-radius: 3px !important;
+}
+
+#chat-messages::-webkit-scrollbar-thumb,
+#chapters-section::-webkit-scrollbar-thumb {
+  background: rgba(79, 70, 229, 0.3) !important;
+  border-radius: 3px !important;
+}
+
+#chat-messages::-webkit-scrollbar-thumb:hover,
+#chapters-section::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 70, 229, 0.5) !important;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  #yt-analyzer-panel {
+    background: #1f2937 !important;
+    color: #ffffff !important;
+  }
+  
+  #yt-analyzer-panel .panel-header {
+    border-bottom-color: #374151 !important;
+    background: rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  #yt-analyzer-panel .video-info,
+  #yt-analyzer-panel .chapters-section {
+    border-bottom-color: #374151 !important;
+  }
+  
+  #yt-analyzer-panel .input-container {
+    border-top-color: #374151 !important;
+  }
+  
+  #chat-input {
+    background: #374151 !important;
+    border-color: #4b5563 !important;
+    color: #ffffff !important;
+  }
+  
+  .message.assistant {
+    background: rgba(55, 65, 81, 0.8) !important;
+    color: #ffffff !important;
+    border-color: rgba(75, 85, 99, 0.3) !important;
+  }
+  
+  .chapter-item {
+    background: rgba(79, 70, 229, 0.2) !important;
+  }
+  
+  .chapter-item:hover {
+    background: rgba(79, 70, 229, 0.3) !important;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  #yt-analyzer-panel {
+    width: 25vw !important;
+    min-width: 300px !important;
+  }
+  
+  #primary {
+    width: 75vw !important;
+  }
+}
+
+@media (max-width: 900px) {
+  #yt-analyzer-panel {
+    width: 100vw !important;
+    min-width: unset !important;
+    max-width: unset !important;
+    border-radius: 0 !important;
+  }
+  
+  #primary {
+    width: 100vw !important;
+  }
+  
+  #yt-analyzer-icon {
+    bottom: 20px !important;
+    top: unset !important;
+  }
+}
+
+/* Animation Classes */
+.panel-slide-in {
+  animation: slideInRight 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.message-fade-in {
+  animation: fadeInUp 0.4s ease !important;
+}
+
+/* Focus Styles */
+#yt-analyzer-panel *:focus {
+  outline: 2px solid #4F46E5 !important;
+  outline-offset: 2px !important;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  #yt-analyzer-icon,
+  #send-btn {
+    border: 2px solid currentColor !important;
+  }
+  
+  .chapter-item {
+    border: 1px solid currentColor !important;
+  }
+}
+
+/* Music Player Animations */
+@keyframes musicWave {
+  0%, 100% { 
+    transform: translateX(-100%); 
+    opacity: 0.3; 
+  }
+  50% { 
+    transform: translateX(100%); 
+    opacity: 0.6; 
+  }
+}
+
+@keyframes livePulse {
+  0%, 100% { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+  50% { 
+    opacity: 0.5; 
+    transform: scale(1.2); 
+  }
+}
+
+@keyframes progressMove {
+  0% { width: 0%; }
+  30% { width: 40%; }
+  60% { width: 70%; }
+  100% { width: 100%; }
+}
+
+@keyframes volumeBar1 {
+  0%, 100% { height: 8px; opacity: 0.6; }
+  50% { height: 12px; opacity: 1; }
+}
+
+@keyframes volumeBar2 {
+  0%, 100% { height: 10px; opacity: 0.6; }
+  50% { height: 14px; opacity: 1; }
+}
+
+@keyframes volumeBar3 {
+  0%, 100% { height: 6px; opacity: 0.6; }
+  50% { height: 10px; opacity: 1; }
+}
+
+@keyframes eq1 {
+  0%, 100% { height: 4px; }
+  50% { height: 12px; }
+}
+
+@keyframes eq2 {
+  0%, 100% { height: 8px; }
+  50% { height: 16px; }
+}
+
+@keyframes eq3 {
+  0%, 100% { height: 6px; }
+  50% { height: 14px; }
+}
+
+@keyframes eq4 {
+  0%, 100% { height: 10px; }
+  50% { height: 18px; }
+}
+
+@keyframes eq5 {
+  0%, 100% { height: 5px; }
+  50% { height: 13px; }
+}
+
+/* Media Controls Styling */
+.control-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  transform: scale(1.1) !important;
+}
+
+#play-pause-btn {
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 2px solid rgba(255, 255, 255, 0.4) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+#play-pause-btn svg {
+  opacity: 1 !important;
+  visibility: visible !important;
+  fill: #000000 !important;
+  color: #000000 !important;
+}
+
+#play-pause-btn:hover {
+  background: rgba(255, 255, 255, 1) !important;
+  transform: scale(1.05) !important;
+  border: 2px solid #8b5cf6 !important;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.6), 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+}
+
+#play-pause-btn:hover svg {
+  fill: #000000 !important;
+  color: #000000 !important;
+}
+
+#play-pause-btn:active {
+  transform: scale(0.95) !important;
+}
+
+.progress-bar-container:hover #progress-handle {
+  opacity: 1 !important;
+}
+
+.media-controls {
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* Progress Bar Animations */
+#progress-bar {
+  transition: width 0.1s ease !important;
+}
+
+#progress-handle {
+  transition: opacity 0.3s ease, right 0.1s ease !important;
+}
+
+/* Button Active States */
+.control-btn:active {
+  transform: scale(0.9) !important;
+}
+
+/* Shuffle and Repeat Active States */
+#shuffle-btn.active,
+#repeat-btn.active {
+  color: #4F46E5 !important;
+  background: rgba(79, 70, 229, 0.2) !important;
+}
+
+/* Video Info Drawer */
+.video-info-drawer {
+  will-change: height, transform, opacity !important;
+  transition: height 0.3s ease, min-height 0.3s ease, transform 0.3s ease, opacity 0.3s ease !important;
+}
+
+.drawer-handle {
+  transition: all 0.3s ease !important;
+}
+
+.drawer-handle:hover {
+  background: rgba(255, 255, 255, 0.6) !important;
+  height: 10px !important;
+}
+
+.drawer-handle:active {
+  cursor: ns-resize !important;
+}
+
+/* Handle indicator animation */
+.drawer-handle div {
+  transition: transform 0.3s ease !important;
+}
+
+/* Restore Tab Animation */
+#restore-drawer-tab {
+  animation: slideInTab 0.3s ease !important;
+}
+
+@keyframes slideInTab {
+  from {
+    opacity: 0;
+    right: -100px;
+  }
+  to {
+    opacity: 1;
+    right: -60px;
+  }
+}
+
+/* Drawer content protection */
+.drawer-content {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+}
+
+.drawer-content button,
+.drawer-content .control-btn {
+  pointer-events: auto !important;
+  user-select: none !important;
+}
+
+/* Smooth resizing */
+.video-info-drawer.resizing {
+  transition: none !important;
+}
+
+/* Collapsed state */
+.video-info-drawer.collapsed {
+  height: 32px !important;
+  min-height: 32px !important;
+}
+
+.video-info-drawer.collapsed .drawer-content {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+
+
+/* Drawer Handle Styles */
+#drawer-handle {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.95), rgba(139, 92, 246, 0.95)) !important;
+  border-radius: 8px 0 0 8px !important;
+  box-shadow: -3px 0 12px rgba(0, 0, 0, 0.3) !important;
+  cursor: grab !important;
+  transition: all 0.3s ease !important;
+}
+
+#drawer-handle:hover {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 1), rgba(139, 92, 246, 1)) !important;
+  transform: translateY(-50%) translateX(-3px) !important;
+  box-shadow: -5px 0 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+#drawer-handle:active {
+  cursor: grabbing !important;
+  transform: translateY(-50%) translateX(0px) !important;
+}
+
+#drawer-handle .handle-grip {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+}
+
+#drawer-handle .grip-line {
+  width: 3px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+
+#drawer-handle .grip-line:nth-child(1) { opacity: 0.9; }
+#drawer-handle .grip-line:nth-child(2) { opacity: 0.7; }
+#drawer-handle .grip-line:nth-child(3) { opacity: 0.9; }
+
+#drawer-handle:hover .grip-line {
+  background: rgba(255, 255, 255, 1);
+  height: 14px;
+}
+
+.video-info.minimized {
+  width: 80px !important;
+  height: 80px !important;
+  border-radius: 0 50px 50px 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  opacity: 0.8 !important;
+  transform: translateX(-85%) !important;
+  transition: all 0.3s ease !important;
+}
+
+.video-info.minimized:hover {
+  opacity: 1 !important;
+  transform: translateX(-70%) !important;
+}
+
+#restore-drawer-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  #yt-analyzer-icon .pulse-ring,
+  .music-wave-bg,
+  .live-dot,
+  .progress-bar,
+  .volume-bars div,
+  .equalizer div {
+    animation: none !important;
+  }
+}
